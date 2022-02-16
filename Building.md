@@ -23,7 +23,7 @@ Before we started programming, we set up some code conventions. Below is a list 
 - Always use double quotes, never single quotes, on attributes.
 
 ### CSS
-- Classnames are lowercase and use dashes inbetween words.
+- Classnames are lowercase and use dashes between words.
 - Meaningful classnames
 - Avoid specifying units for zero values, e.g., ```margin: 0;``` instead of ```margin: 0px;```.
 
