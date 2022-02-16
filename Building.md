@@ -16,6 +16,7 @@ which will be displayed in Daphne Zwuup's svg Camera.The screen
 of the camera has to display the upperbody of every FDND student.
 
 ## Code Conventions
+Before we started programming, we set up some code conventions. Below is a list of conventions we have established.
 
 ### HTML
 - Nested elements should be indented once (two spaces).
