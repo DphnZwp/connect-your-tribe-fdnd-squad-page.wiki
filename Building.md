@@ -15,4 +15,16 @@ search the buisnesscard of every FDND Student.
 which will be displayed in Daphne Zwuup's svg Camera.The screen
 of the camera has to display the upperbody of every FDND student.
 
-----------------------------------
+## Code Conventions
+
+### HTML
+- Nested elements should be indented once (two spaces).
+- Always use double quotes, never single quotes, on attributes.
+
+### CSS
+- Classnames are lowercase and use dashes inbetween words.
+- Meaningful classnames
+- Avoid specifying units for zero values, e.g., ```margin: 0;``` instead of ```margin: 0px;```.
+
+### Javascript
+- Use camelcase for identifier names (variables and functions). For example: firstSecond.
