@@ -14,5 +14,4 @@ search the buisnesscard of every FDND Student.
 Jean Rojer is in charge integrating the API into the javaScript 
 which will be displayed in Daphne Zwuup's svg Camera.The screen
 of the camera has to display the upperbody of every FDND student.
-
-----------------------------------
+<p>----------------------------------</p>
